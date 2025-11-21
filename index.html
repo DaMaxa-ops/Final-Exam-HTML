@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Analyse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo"><b>Apex Analyse</b></div>
+
+    <nav class="navbar">
+        <button class="nav-btn" data-page="home">Home</button>
+        <button class="nav-btn" data-page="search">Leaderboard</button>
+        <button class="nav-btn" data-page="maps">Maps</button>
+        <button class="nav-btn" data-page="news">News</button>
+    </nav>
+
+    <div class="profile-area">
+        <button id="theme-toggle" class="theme-btn">Light</button>
+        <a href="create-account.html" class="create-account-btn">Create Account</a>
+    </div>
+</header>
+
+<main>
+    <section id="home-page" class="page-section">
+        <div class="welcome-container">
+            <h1>Welcome to Apex Analyse</h1>
+            <p>The live leaderboard, player stats and map rotation hub.</p>
+            <p>New Season Coming!</p>
+        </div>
+
+        <div class="video-container">
+            <video id="news-video" controls autoplay muted loop>
+                <source src="video/video1.mp4" type="video/mp4">
+            </video>
+            <div class="video-caption">
+                <p class="caption-text">Season 27 Gameplay Trailer - New features and updates</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="search-page" class="page-section hidden">
+        <h2>Leaderboard</h2>
+
+        <div class="search-disabled-msg">
+            Player search is <b>available</b>. Enter name below:
+        </div>
+
+        <input id="searchInput" class="search-input" type="text" placeholder="Enter player name...">
+        <button id="searchBtn" class="search-btn">Search</button>
+
+        <div class="leaderboard">
+            <h3>Top Players</h3>
+            <ul id="leader-list"></ul>
+        </div>
+    </section>
+
+    <section id="maps-page" class="page-section hidden">
+        <h2>Daily Map Rotation (21:00 MSK)</h2>
+
+        <div class="map-container">
+            <img id="map-image" src="" alt="">
+
+            <div class="map-info">
+                <h3 id="map-name">Loading...</h3>
+                <p id="map-desc">Loading...</p>
+                <p class="timer">Next update at: <b>21:00 MSK</b></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="news-page" class="page-section hidden">
+        <h2>News</h2>
+        <p>Latest Apex Legends updates:</p>
+
+        <div class="news-grid">
+            <div class="news-card" data-news="news1">
+                <img class="news-image" src="images/news/news1.avif" alt="">
+                <div class="news-title">Supersonic Event</div>
+                <div class="news-text">Break the sound barrier in the Supersonic Event.</div>
+            </div>
+
+            <div class="news-card" data-news="news2">
+                <img class="news-image" src="images/news/news2.avif" alt="">
+                <div class="news-title">Amped Patch Notes</div>
+                <div class="news-text">Apex Legends. Amped Patch Notes</div>
+            </div>
+
+            <div class="news-card" data-news="news3">
+                <img class="news-image" src="images/news/news3.avif" alt="">
+                <div class="news-title">New updates!</div>
+                <div class="news-text">Major updates coming to Olympus in the next patch.</div>
+            </div>
+
+            <div class="news-card" data-news="news4">
+                <img class="news-image" src="images/news/news4.avif" alt="">
+                <div class="news-title">Update sound</div>
+                <div class="news-text">Sound changes</div>
+            </div>
+
+            <div class="news-card" data-news="news5">
+                <img class="news-image" src="images/news/news5.avif" alt="">
+                <div class="news-title">Raise Hell</div>
+                <div class="news-text">A brand new event coming. Be ready for joining "Raise Hell"</div>
+            </div>
+
+            <div class="news-card" data-news="news6">
+                <img class="news-image" src="images/news/news6.avif" alt="">
+                <div class="news-title">Wild Iron</div>
+                <div class="news-text">Make jokes in the brand new event "Wild Iron"</div>
+            </div>
+
+            <div class="news-card" data-news="news7">
+                <img class="news-image" src="images/news/news7.avif" alt="">
+                <div class="news-title">Galactic Games</div>
+                <div class="news-text">Join event "Galactic Games"</div>
+            </div>
+
+            <div class="news-card" data-news="news8">
+                <img class="news-image" src="images/news/news8.avif" alt="">
+                <div class="news-title">Description Update</div>
+                <div class="news-text">Description update "ShowDown"</div>
+            </div>
+
+            <div class="news-card" data-news="news9">
+                <img class="news-image" src="images/news/news9.avif" alt="">
+                <div class="news-title">ShowDown is coming</div>
+                <div class="news-text">New game  mode: ShowDown</div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p class="caption-text"><b>The project and people involved are not sponsored, affiliated or endorsed by EA/Respawn/EAC in any way. This is made by a player, for players. All images, icons and trademarks belong to their respective owner.</b> Apex Legends is a registered trademark of EA. Game assets, materials and icons belong to Electronic Arts. Be aware, EA and Respawn do not endorse the content of this website nor are responsible for this website content. Google Play and the Google Play logo are trademarks of Google LLC. App Store and the App Store logo are trademarks of Apple Inc.</p>
+        <p class="caption-text"> Made with ❤ by Maksim | Let's connect on WeChat! </p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

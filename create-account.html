@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="header">
+    <div class="logo"><b>Apex Analyse</b></div>
+
+    <nav class="navbar">
+        <a class="nav-btn" href="index.html">← Back</a>
+    </nav>
+</header>
+
+<section class="page-section">
+    <div class="form-container">
+        <h2 class="form-title">Create Account</h2>
+
+        <form class="account-form">
+            <label>Nickname:
+                <input type="text" id="acc-nick" required>
+                <span class="requirement">Minimum 3 characters, letters and numbers only</span>
+            </label>
+
+            <label>Email:
+                <input type="email" id="acc-email" required>
+                <span class="requirement">Valid email address required</span>
+            </label>
+
+            <label>Password:
+                <input type="password" id="acc-pass" required>
+                <span class="requirement">Minimum 8 characters, at least 1 uppercase letter and 1 number</span>
+            </label>
+
+            <label>Repeat Password:
+                <input type="password" id="acc-pass2" required>
+                <span class="requirement">Must match the password above</span>
+            </label>
+
+            <h3>Link your accounts</h3>
+            <p>You can add account later</p>
+
+            <div class="social-icons">
+                <img src="images/social/twitch.png" alt="Twitch" class="social-icon" data-platform="twitch">
+                <img src="images/social/youtube.png" alt="YouTube" class="social-icon" data-platform="youtube">
+                <img src="images/social/wechat.png" alt="WeChat" class="social-icon" data-platform="wechat">
+            </div>
+
+            <button class="submit-btn" id="acc-submit">Create Account</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p class="caption-text"><b>The project and people involved are not sponsored, affiliated or endorsed by EA/Respawn/EAC in any way. This is made by a player, for players. All images, icons and trademarks belong to their respective owner.</b> Apex Legends is a registered trademark of EA. Game assets, materials and icons belong to Electronic Arts. Be aware, EA and Respawn do not endorse the content of this website nor are responsible for this website content. Google Play and the Google Play logo are trademarks of Google LLC. App Store and the App Store logo are trademarks of Apple Inc.</p>
+        <p class="caption-text"> Made with ❤ by Maksim | Let's connect on WeChat! </p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
